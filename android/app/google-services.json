@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903696519501",
+    "project_id": "grouporderapp-56aa9",
+    "storage_bucket": "grouporderapp-56aa9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903696519501:android:e47c653a17ab765d5de704",
+        "android_client_info": {
+          "package_name": "com.goapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArhh5nuopfKJBCe7HjNG8wKxUU2cFT3NA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

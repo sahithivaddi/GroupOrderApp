@@ -4,8 +4,8 @@
   "packages": [
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-reanimated\\android\\build\\intermediates\\prefab_package\\debug\\prefab",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-worklets\\android\\build\\intermediates\\prefab_package\\debug\\prefab",
-    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\7672feead9c7d589c9cfdd9ac919510a\\transformed\\react-android-0.86.2-debug\\prefab",
-    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\b2759a7b7ff6d558a3f11be552a86e66\\transformed\\hermes-android-250829098.0.16-debug\\prefab",
-    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\561635a91dfd0a58bccc3f50eab6a010\\transformed\\fbjni-0.7.0\\prefab"
+    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\d45154687ad99241e9a258f6e8fdfb4e\\transformed\\react-android-0.84.1-debug\\prefab",
+    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\358eeb7cda3acfca3bf07b8b80d49d10\\transformed\\hermes-android-250829098.0.9-debug\\prefab",
+    "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\a2d93b585ad2db8efc5120dd79c6e6ab\\transformed\\fbjni-0.7.0\\prefab"
   ]
 }

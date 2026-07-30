@@ -1,8 +1,8 @@
 if(NOT TARGET ReactAndroid::hermestooling)
 add_library(ReactAndroid::hermestooling SHARED IMPORTED)
 set_target_properties(ReactAndroid::hermestooling PROPERTIES
-    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/hermestooling/libs/android.x86_64/libhermestooling.so"
-    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/hermestooling/include"
+    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/hermestooling/libs/android.x86_64/libhermestooling.so"
+    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/hermestooling/include"
     INTERFACE_LINK_LIBRARIES ""
 )
 endif()
@@ -10,8 +10,8 @@ endif()
 if(NOT TARGET ReactAndroid::jsi)
 add_library(ReactAndroid::jsi SHARED IMPORTED)
 set_target_properties(ReactAndroid::jsi PROPERTIES
-    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/jsi/libs/android.x86_64/libjsi.so"
-    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/jsi/include"
+    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/jsi/libs/android.x86_64/libjsi.so"
+    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/jsi/include"
     INTERFACE_LINK_LIBRARIES ""
 )
 endif()
@@ -19,8 +19,8 @@ endif()
 if(NOT TARGET ReactAndroid::reactnative)
 add_library(ReactAndroid::reactnative SHARED IMPORTED)
 set_target_properties(ReactAndroid::reactnative PROPERTIES
-    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/reactnative/libs/android.x86_64/libreactnative.so"
-    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/7672feead9c7d589c9cfdd9ac919510a/transformed/react-android-0.86.2-debug/prefab/modules/reactnative/include"
+    IMPORTED_LOCATION "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/reactnative/libs/android.x86_64/libreactnative.so"
+    INTERFACE_INCLUDE_DIRECTORIES "C:/Users/veera/.gradle/caches/8.13/transforms/d45154687ad99241e9a258f6e8fdfb4e/transformed/react-android-0.84.1-debug/prefab/modules/reactnative/include"
     INTERFACE_LINK_LIBRARIES ""
 )
 endif()
