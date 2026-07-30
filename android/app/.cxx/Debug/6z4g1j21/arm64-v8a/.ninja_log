@@ -1,0 +1,14 @@
+# ninja log v5
+13	136	0	C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/CMakeFiles/cmake.verify_globs	8623fede21d566ff
+183	15522	8070735721376033	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/23e74ae00baa94b3b5dbcf5635564f27/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	62573908322f0074
+109	16490	8070735731366669	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7714d3b32116c5788b7be6e97a5f6616/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	80f159cf986fdfda
+162	16749	8070735733973681	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/a9821e317be0d8c717f93433e46e63d7/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	1a88944992f47da8
+18	18155	8070735747961818	CMakeFiles/appmodules.dir/OnLoad.cpp.o	4dcdd8f668dc142b
+59	20100	8070735767114128	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b9237cad665c88eae0afb49ab6c1c5a7/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	9412b8faee6cffa6
+205	20296	8070735769414902	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7714d3b32116c5788b7be6e97a5f6616/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	fcd26b4928194964
+143	21100	8070735777126759	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/23e74ae00baa94b3b5dbcf5635564f27/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	211325e263b10cec
+126	21773	8070735784072759	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/69e4fd4a9c3f451c539f350e6230860b/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	ef69d5b7434ae160
+42	22665	8070735792969311	CMakeFiles/appmodules.dir/C_/Users/veera/RNP/GOAPP/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	e8db44cffee380f
+88	22845	8070735794934063	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d4620deb49c8fb869cb20cfc06738b95/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	9038884fa82dd4b6
+22846	23236	8070735798944401	C:/Users/veera/RNP/GOAPP/android/app/build/intermediates/cxx/Debug/6z4g1j21/obj/arm64-v8a/libreact_codegen_safeareacontext.so	2166b14fbe91b18d
+23236	23386	8070735800479394	C:/Users/veera/RNP/GOAPP/android/app/build/intermediates/cxx/Debug/6z4g1j21/obj/arm64-v8a/libappmodules.so	232c5305bb570475

@@ -1,0 +1,14 @@
+# ninja log v5
+4	42	0	C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/x86/CMakeFiles/cmake.verify_globs	f122b4166a0331d9
+45	3903	8070736048905821	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/e4a3463b356d3df17a5643c5843f04d7/source/codegen/jni/react/renderer/components/safeareacontext/States.cpp.o	9fcce02a7b94ba62
+14	5011	8070736059730055	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/23e74ae00baa94b3b5dbcf5635564f27/codegen/jni/react/renderer/components/safeareacontext/EventEmitters.cpp.o	df4a32ca294e74
+53	5895	8070736068822511	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b9a83c0b8c118b1bd62d50a97292be6f/android/build/generated/source/codegen/jni/safeareacontext-generated.cpp.o	e216e8c54f97a07b
+64	6751	8070736077315013	CMakeFiles/appmodules.dir/OnLoad.cpp.o	cece57eca2dc5470
+7	7859	8070736088409088	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/d3599666d262209a39f06e6b616dcc91/cpp/react/renderer/components/safeareacontext/RNCSafeAreaViewState.cpp.o	34a1139dd4af2147
+36	8290	8070736092779895	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/23e74ae00baa94b3b5dbcf5635564f27/codegen/jni/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	b6b636030c2c75fe
+29	8553	8070736095317409	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/e4a3463b356d3df17a5643c5843f04d7/source/codegen/jni/react/renderer/components/safeareacontext/Props.cpp.o	5e948025893cb4b4
+21	9401	8070736103734042	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/7714d3b32116c5788b7be6e97a5f6616/jni/react/renderer/components/safeareacontext/ComponentDescriptors.cpp.o	a09e97466a697c63
+1	10469	8070736114528308	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/b9237cad665c88eae0afb49ab6c1c5a7/react/renderer/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	af32b86779f1e737
+73	10637	8070736116121702	CMakeFiles/appmodules.dir/C_/Users/veera/RNP/GOAPP/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	a0472f40cf93ba0f
+10470	10660	8070736116522363	C:/Users/veera/RNP/GOAPP/android/app/build/intermediates/cxx/Debug/6z4g1j21/obj/x86/libreact_codegen_safeareacontext.so	f6f3e6bf2c0793f9
+10660	10801	8070736117990458	C:/Users/veera/RNP/GOAPP/android/app/build/intermediates/cxx/Debug/6z4g1j21/obj/x86/libappmodules.so	ed11f22d43b93d56
