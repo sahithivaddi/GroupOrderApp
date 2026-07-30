@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+
 import {
   View,
   Text,
@@ -7,19 +8,32 @@ import {
   StyleSheet,
   Alert,
 } from 'react-native';
-import { useNavigation } from '@react-navigation/native';
+import { loginUser } from '../../firebase/FirebaseAuthentication';
 
-export default function LoginScreen(props: any) {
-  const navigation = useNavigation();
+export default function LoginScreen() {
   const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
 
-  const handleLogin = () => {
-    console.log(props, 'rtdyfugiogfghjkl');
+  const handleLogin = async () => {
     if (!email.trim()) {
       Alert.alert('Please enter your email');
       return;
-    } else {
-      navigation.navigate('Home');
+    }
+
+    if (!password.trim()) {
+      Alert.alert('Please enter your password');
+      return;
+    }
+
+    try {
+      const user = await loginUser(email, password);
+
+      console.log('Logged in user:', user.uid);
+
+      // No navigation here
+      // Firebase AuthContext will update automatically
+    } catch (error: any) {
+      Alert.alert('Login Failed', error.message);
     }
   };
 
@@ -36,8 +50,16 @@ export default function LoginScreen(props: any) {
         onChangeText={setEmail}
       />
 
+      <TextInput
+        style={styles.input}
+        placeholder="Enter your password"
+        secureTextEntry
+        value={password}
+        onChangeText={setPassword}
+      />
+
       <TouchableOpacity style={styles.button} onPress={handleLogin}>
-        <Text style={styles.buttonText}>Continue</Text>
+        <Text style={styles.buttonText}>Login</Text>
       </TouchableOpacity>
     </View>
   );
@@ -50,12 +72,14 @@ const styles = StyleSheet.create({
     padding: 20,
     backgroundColor: '#fff',
   },
+
   title: {
     fontSize: 30,
     fontWeight: 'bold',
     marginBottom: 30,
     textAlign: 'center',
   },
+
   input: {
     height: 50,
     borderWidth: 1,
@@ -64,6 +88,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 15,
     marginBottom: 20,
   },
+
   button: {
     backgroundColor: '#007AFF',
     height: 50,
@@ -71,6 +96,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
+
   buttonText: {
     color: '#fff',
     fontSize: 16,

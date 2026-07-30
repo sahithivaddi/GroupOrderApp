@@ -52,6 +52,26 @@ if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   file(TOUCH_NOCREATE "C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/x86_64/CMakeFiles/cmake.verify_globs")
 endif()
 
+# react_codegen_SRCS at C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/CMakeLists.txt:9 (file)
+file(GLOB NEW_GLOB LIST_DIRECTORIES true "C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/*.cpp")
+set(OLD_GLOB
+  "C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/RNFBDatabaseTurboModules-generated.cpp"
+  )
+if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
+  message("-- GLOB mismatch!")
+  file(TOUCH_NOCREATE "C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/x86_64/CMakeFiles/cmake.verify_globs")
+endif()
+
+# react_codegen_SRCS at C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/CMakeLists.txt:9 (file)
+file(GLOB NEW_GLOB LIST_DIRECTORIES true "C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/react/renderer/components/RNFBDatabaseTurboModules/*.cpp")
+set(OLD_GLOB
+  "C:/Users/veera/RNP/GOAPP/node_modules/@react-native-firebase/database/android/src/reactnative/java/io/invertase/firebase/database/generated/jni/react/renderer/components/RNFBDatabaseTurboModules/RNFBDatabaseTurboModulesJSI-generated.cpp"
+  )
+if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
+  message("-- GLOB mismatch!")
+  file(TOUCH_NOCREATE "C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/x86_64/CMakeFiles/cmake.verify_globs")
+endif()
+
 # react_codegen_SRCS at C:/Users/veera/RNP/GOAPP/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni/CMakeLists.txt:9 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "C:/Users/veera/RNP/GOAPP/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni/*.cpp")
 set(OLD_GLOB

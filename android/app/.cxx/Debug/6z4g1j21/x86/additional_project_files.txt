@@ -2,6 +2,8 @@ C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBAppTurboModules
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBAppTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBAppTurboModules.dir\react\renderer\components\RNFBAppTurboModules\RNFBAppTurboModulesJSI-generated.cpp.o
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBAuthTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBAuthTurboModules.dir\RNFBAuthTurboModules-generated.cpp.o
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBAuthTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBAuthTurboModules.dir\react\renderer\components\RNFBAuthTurboModules\RNFBAuthTurboModulesJSI-generated.cpp.o
+C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBDatabaseTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBDatabaseTurboModules.dir\RNFBDatabaseTurboModules-generated.cpp.o
+C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\RNFBDatabaseTurboModules_autolinked_build\CMakeFiles\react_codegen_RNFBDatabaseTurboModules.dir\9d5a74204a99e7f3cbb0418c0d4612fc\RNFBDatabaseTurboModulesJSI-generated.cpp.o
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\rnreanimated_autolinked_build\CMakeFiles\react_codegen_rnreanimated.dir\react\renderer\components\rnreanimated\ComponentDescriptors.cpp.o
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\rnreanimated_autolinked_build\CMakeFiles\react_codegen_rnreanimated.dir\react\renderer\components\rnreanimated\EventEmitters.cpp.o
 C:\Users\veera\RNP\GOAPP\android\app\.cxx\Debug\6z4g1j21\x86\rnreanimated_autolinked_build\CMakeFiles\react_codegen_rnreanimated.dir\react\renderer\components\rnreanimated\Props.cpp.o

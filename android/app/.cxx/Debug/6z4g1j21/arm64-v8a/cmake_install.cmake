@@ -46,6 +46,7 @@ if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for each subdirectory.
   include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/RNFBAppTurboModules_autolinked_build/cmake_install.cmake")
   include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/RNFBAuthTurboModules_autolinked_build/cmake_install.cmake")
+  include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/RNFBDatabaseTurboModules_autolinked_build/cmake_install.cmake")
   include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/rngesturehandler_codegen_autolinked_build/cmake_install.cmake")
   include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/rnreanimated_autolinked_build/cmake_install.cmake")
   include("C:/Users/veera/RNP/GOAPP/android/app/.cxx/Debug/6z4g1j21/arm64-v8a/safeareacontext_autolinked_build/cmake_install.cmake")
