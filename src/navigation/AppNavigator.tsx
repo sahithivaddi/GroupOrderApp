@@ -6,13 +6,13 @@ import SplashScreen from '../screens/Splash/SplashScreen';
 import LoginScreen from '../screens/Login/LoginScreen';
 import HomeScreen from '../screens/Home/HomeScreen';
 import MenuScreen from '../screens/Menu/MenuScreen';
-
 import { AuthContext } from '../context/AuthContext';
+import CartScreen from '../screens/Cart/cartScreen';
+import CheckOut from '../screens/Checkout/CheckOutScreen';
 
 export type RootStackParamList = {
   Login: undefined;
   Home: undefined;
-
   Menu: {
     restaurantId: string;
     restaurantName: string;
@@ -23,6 +23,8 @@ export type RootStackParamList = {
       price: string;
     }[];
   };
+  Cart: undefined;
+  Checkout: undefined;
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();
@@ -52,6 +54,8 @@ const AppNavigator = () => {
           <>
             <Stack.Screen name="Home" component={HomeScreen} />
             <Stack.Screen name="Menu" component={MenuScreen} />
+            <Stack.Screen name="Cart" component={CartScreen} />
+            <Stack.Screen name="Checkout" component={CheckOut} />
           </>
         )}
       </Stack.Navigator>

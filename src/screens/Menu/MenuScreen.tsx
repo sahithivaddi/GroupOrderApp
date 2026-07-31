@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-
 import {
   View,
   Text,
@@ -10,38 +9,96 @@ import {
 
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../../navigation/AppNavigator';
-import { useNavigation } from '@react-navigation/native';
 import GroupOrderModal from '../GroupOrder/GroupOrderModal';
+import { useCart } from '../../context/CartContext';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Menu'>;
 
 interface MenuItem {
   name: string;
   price: string;
+  quantity?: number;
 }
 
-export default function MenuScreen({ route }: Props) {
+export default function MenuScreen({ route, navigation }: Props) {
   const { restaurantName, menu } = route.params;
 
-  const [menuItems, setMenuItems] = useState<MenuItem[]>(menu);
-  const [visible, setVisible] = useState<boolean>(false);
+  const { addToCart } = useCart();
+
+  const [menuItems, setMenuItems] = useState<MenuItem[]>(
+    menu.map(item => ({
+      ...item,
+      quantity: 1,
+    })),
+  );
+
+  const [visible, setVisible] = useState(false);
+
   const groupOrderLink = 'https://goapp.com/group/ABCD123';
+
+  const updateQuantity = (index: number, value: number) => {
+    setMenuItems(previous =>
+      previous.map((item, i) =>
+        i === index
+          ? {
+              ...item,
+              quantity: Math.max(1, value),
+            }
+          : item,
+      ),
+    );
+  };
+
   return (
     <View style={styles.container}>
       <Text style={styles.title}>{restaurantName}</Text>
 
-      <FlatList<MenuItem>
+      <FlatList
         data={menuItems}
         keyExtractor={(item, index) => index.toString()}
-        renderItem={({ item }) => (
+        contentContainerStyle={{ paddingBottom: 100 }}
+        renderItem={({ item, index }) => (
           <View style={styles.card}>
-            <View>
+            <View style={{ flex: 1 }}>
               <Text style={styles.itemName}>{item.name}</Text>
 
               <Text style={styles.price}>${item.price}</Text>
+
+              <View style={styles.quantityContainer}>
+                <TouchableOpacity
+                  style={styles.qtyButton}
+                  onPress={() =>
+                    updateQuantity(index, (item.quantity || 1) - 1)
+                  }
+                >
+                  <Text style={styles.qtyText}>-</Text>
+                </TouchableOpacity>
+
+                <Text style={styles.quantity}>{item.quantity}</Text>
+
+                <TouchableOpacity
+                  style={styles.qtyButton}
+                  onPress={() =>
+                    updateQuantity(index, (item.quantity || 1) + 1)
+                  }
+                >
+                  <Text style={styles.qtyText}>+</Text>
+                </TouchableOpacity>
+              </View>
             </View>
 
-            <TouchableOpacity style={styles.addButton}>
+            <TouchableOpacity
+              style={styles.addButton}
+              onPress={() => {
+                addToCart({
+                  name: item.name,
+                  price: item.price,
+                  quantity: item.quantity || 1,
+                });
+
+                navigation.navigate('Cart');
+              }}
+            >
               <Text style={styles.addText}>Add</Text>
             </TouchableOpacity>
           </View>
@@ -54,6 +111,7 @@ export default function MenuScreen({ route }: Props) {
       >
         <Text style={styles.groupButtonText}>Group Order</Text>
       </TouchableOpacity>
+
       <GroupOrderModal
         visible={visible}
         groupOrderLink={groupOrderLink}
@@ -80,10 +138,10 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
+    backgroundColor: '#fff',
     padding: 20,
     marginBottom: 15,
     borderRadius: 12,
-    backgroundColor: '#fff',
     elevation: 3,
   },
 
@@ -95,18 +153,47 @@ const styles = StyleSheet.create({
   price: {
     marginTop: 5,
     fontSize: 16,
+    color: '#444',
+  },
+
+  quantityContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginTop: 12,
+  },
+
+  qtyButton: {
+    width: 32,
+    height: 32,
+    borderRadius: 16,
+    backgroundColor: '#E5E5E5',
+    justifyContent: 'center',
+    alignItems: 'center',
+  },
+
+  qtyText: {
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+
+  quantity: {
+    marginHorizontal: 18,
+    fontSize: 18,
+    fontWeight: '600',
   },
 
   addButton: {
     backgroundColor: '#007AFF',
     paddingHorizontal: 20,
-    paddingVertical: 8,
+    paddingVertical: 10,
     borderRadius: 8,
+    marginLeft: 20,
   },
 
   addText: {
     color: '#fff',
     fontWeight: '600',
+    fontSize: 16,
   },
 
   groupButton: {

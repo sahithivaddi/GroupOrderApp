@@ -7,13 +7,15 @@
 
 import React from 'react';
 import { AuthProvider } from './src/context/AuthContext';
-
 import AppNavigator from './src/navigation/AppNavigator';
+import { CartProvider } from './src/context/CartContext';
 
 function App() {
   return (
     <AuthProvider>
-      <AppNavigator />
+      <CartProvider>
+        <AppNavigator />
+      </CartProvider>
     </AuthProvider>
   );
 }
