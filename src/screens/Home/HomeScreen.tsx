@@ -1,4 +1,5 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
+
 import {
   TouchableOpacity,
   Text,
@@ -6,62 +7,98 @@ import {
   StyleSheet,
   Image,
   FlatList,
+  ActivityIndicator,
 } from 'react-native';
+
 import { useNavigation } from '@react-navigation/native';
+import { getRestaurants, Restaurant } from '../../services/restaurentService';
+import { NativeStackNavigationProp } from '@react-navigation/native-stack';
+
+import { RootStackParamList } from '../../navigation/AppNavigator';
 
 export default function Home() {
-  const navigation = useNavigation();
-  const restaurants = [
-    {
-      id: '1',
-      name: 'Burger king',
-      cuisine: 'Burgers • Fries • Shakes',
-      rating: '4.4',
-      image:
-        'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1000',
-    },
-    {
-      id: '2',
-      name: 'Chick-fil-A',
-      cuisine: 'Chicken Sandwiches • Nuggets • Salads',
-      rating: '4.6',
-      image:
-        'https://www.tastingtable.com/img/gallery/12-facts-you-didnt-know-about-chick-fil-as-chicken/intro-1737573743.webp',
-    },
-  ];
+  const navigation =
+    useNavigation<NativeStackNavigationProp<RootStackParamList>>();
 
-  const renderItem = ({ item }) => (
+  const [restaurants, setRestaurants] = useState<Restaurant[]>([]);
+
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    loadRestaurants();
+  }, []);
+
+  const loadRestaurants = async () => {
+    try {
+      const data = await getRestaurants();
+
+      console.log('Restaurants:', data);
+
+      setRestaurants(data);
+    } catch (error) {
+      console.log('Firestore Error:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const renderItem = ({ item }: { item: Restaurant }) => (
     <TouchableOpacity
       style={styles.card}
-      onPress={() => navigation.navigate('Menu')}
+      onPress={() =>
+        navigation.navigate('Menu', {
+          restaurantId: item.id,
+          restaurantName: item.name,
+          cuisine: item.cuisine,
+          menu: item.menu,
+          restaurantRating: item.rating,
+        })
+      }
     >
-      <Image source={{ uri: item.image }} style={styles.image} />
-      <View style={{ padding: 20 }}>
+      <Image
+        source={{
+          uri: item.image,
+        }}
+        style={styles.image}
+      />
+
+      <View style={styles.details}>
         <Text style={styles.name}>{item.name}</Text>
+
         <Text>{item.cuisine}</Text>
+
         <Text>⭐ {item.rating}</Text>
       </View>
     </TouchableOpacity>
   );
+
+  if (loading) {
+    return (
+      <View style={styles.center}>
+        <ActivityIndicator size="large" />
+      </View>
+    );
+  }
+
   return (
     <View style={styles.container}>
-      <View style={styles.container}>
-        <FlatList
-          data={restaurants}
-          keyExtractor={item => item.id}
-          renderItem={renderItem}
-          showsVerticalScrollIndicator={false}
-        />
-      </View>
+      <FlatList
+        data={restaurants}
+        keyExtractor={item => item.id}
+        renderItem={renderItem}
+        showsVerticalScrollIndicator={false}
+      />
     </View>
   );
 }
+
 const styles = StyleSheet.create({
   container: {
     flex: 1,
     padding: 20,
     backgroundColor: '#fff',
   },
+
   card: {
     backgroundColor: '#fff',
     borderRadius: 18,
@@ -69,24 +106,25 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     elevation: 5,
   },
+
   image: {
     width: '100%',
     height: 150,
   },
+
+  details: {
+    padding: 20,
+  },
+
   name: {
     fontSize: 20,
     fontWeight: '700',
+    marginBottom: 5,
   },
-  button: {
-    backgroundColor: '#007AFF',
-    height: 50,
-    borderRadius: 8,
+
+  center: {
+    flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-  },
-  buttonText: {
-    color: '#fff',
-    fontSize: 16,
-    fontWeight: '600',
   },
 });

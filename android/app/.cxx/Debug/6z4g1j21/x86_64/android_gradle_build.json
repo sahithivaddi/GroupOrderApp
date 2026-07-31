@@ -3,6 +3,7 @@
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\app\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\app\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\auth\\android\\src\\main\\java\\io\\invertase\\firebase\\auth\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\database\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\database\\generated\\jni\\CMakeLists.txt",
+    "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\firestore\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\firestore\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-gesture-handler\\android\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-reanimated\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
@@ -53,6 +54,11 @@
       "toolchain": "toolchain",
       "abi": "x86_64",
       "artifactName": "react_codegen_RNFBDatabaseTurboModules"
+    },
+    "react_codegen_RNFBFirestoreTurboModules::@57d2c007211595d8fccf": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "react_codegen_RNFBFirestoreTurboModules"
     },
     "react_codegen_rngesturehandler_codegen::@39f233abcd2c728bc6ec": {
       "toolchain": "toolchain",

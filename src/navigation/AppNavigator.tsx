@@ -12,7 +12,17 @@ import { AuthContext } from '../context/AuthContext';
 export type RootStackParamList = {
   Login: undefined;
   Home: undefined;
-  Menu: undefined;
+
+  Menu: {
+    restaurantId: string;
+    restaurantName: string;
+    restaurantRating: number;
+    cuisine: string;
+    menu: {
+      name: string;
+      price: string;
+    }[];
+  };
 };
 
 const Stack = createNativeStackNavigator<RootStackParamList>();

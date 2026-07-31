@@ -3,6 +3,7 @@
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\app\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\app\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\auth\\android\\src\\main\\java\\io\\invertase\\firebase\\auth\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\database\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\database\\generated\\jni\\CMakeLists.txt",
+    "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\@react-native-firebase\\firestore\\android\\src\\reactnative\\java\\io\\invertase\\firebase\\firestore\\generated\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-gesture-handler\\android\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-reanimated\\android\\build\\generated\\source\\codegen\\jni\\CMakeLists.txt",
     "C:\\Users\\veera\\RNP\\GOAPP\\node_modules\\react-native-safe-area-context\\android\\src\\main\\jni\\CMakeLists.txt",
@@ -87,6 +88,11 @@
         "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\d45154687ad99241e9a258f6e8fdfb4e\\transformed\\react-android-0.84.1-debug\\prefab\\modules\\jsi\\libs\\android.arm64-v8a\\libjsi.so",
         "C:\\Users\\veera\\.gradle\\caches\\8.13\\transforms\\d45154687ad99241e9a258f6e8fdfb4e\\transformed\\react-android-0.84.1-debug\\prefab\\modules\\reactnative\\libs\\android.arm64-v8a\\libreactnative.so"
       ]
+    },
+    "react_codegen_RNFBFirestoreTurboModules::@57d2c007211595d8fccf": {
+      "artifactName": "react_codegen_RNFBFirestoreTurboModules",
+      "abi": "arm64-v8a",
+      "runtimeFiles": []
     },
     "react_codegen_rnworklets::@68f58d84d4754f193387": {
       "artifactName": "react_codegen_rnworklets",

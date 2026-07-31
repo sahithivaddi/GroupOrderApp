@@ -1,11 +1,52 @@
-import React from 'react';
-import { TouchableOpacity, Text, View, StyleSheet } from 'react-native';
+import React, { useState } from 'react';
 
-export default function MenuScreen() {
+import {
+  View,
+  Text,
+  FlatList,
+  StyleSheet,
+  TouchableOpacity,
+} from 'react-native';
+
+import { NativeStackScreenProps } from '@react-navigation/native-stack';
+import { RootStackParamList } from '../../navigation/AppNavigator';
+
+type Props = NativeStackScreenProps<RootStackParamList, 'Menu'>;
+
+interface MenuItem {
+  name: string;
+  price: string;
+}
+
+export default function MenuScreen({ route }: Props) {
+  const { restaurantName, menu } = route.params;
+
+  const [menuItems, setMenuItems] = useState<MenuItem[]>(menu);
+
   return (
     <View style={styles.container}>
-      <TouchableOpacity style={styles.button}>
-        <Text style={styles.buttonText}>Group Order</Text>
+      <Text style={styles.title}>{restaurantName}</Text>
+
+      <FlatList<MenuItem>
+        data={menuItems}
+        keyExtractor={(item, index) => index.toString()}
+        renderItem={({ item }) => (
+          <View style={styles.card}>
+            <View>
+              <Text style={styles.itemName}>{item.name}</Text>
+
+              <Text style={styles.price}>${item.price}</Text>
+            </View>
+
+            <TouchableOpacity style={styles.addButton}>
+              <Text style={styles.addText}>Add</Text>
+            </TouchableOpacity>
+          </View>
+        )}
+      />
+
+      <TouchableOpacity style={styles.groupButton}>
+        <Text style={styles.groupButtonText}>Group Order</Text>
       </TouchableOpacity>
     </View>
   );
@@ -17,14 +58,56 @@ const styles = StyleSheet.create({
     padding: 20,
     backgroundColor: '#fff',
   },
-  button: {
+
+  title: {
+    fontSize: 26,
+    fontWeight: 'bold',
+    marginBottom: 20,
+  },
+
+  card: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    padding: 20,
+    marginBottom: 15,
+    borderRadius: 12,
+    backgroundColor: '#fff',
+    elevation: 3,
+  },
+
+  itemName: {
+    fontSize: 18,
+    fontWeight: '600',
+  },
+
+  price: {
+    marginTop: 5,
+    fontSize: 16,
+  },
+
+  addButton: {
     backgroundColor: '#007AFF',
+    paddingHorizontal: 20,
+    paddingVertical: 8,
+    borderRadius: 8,
+  },
+
+  addText: {
+    color: '#fff',
+    fontWeight: '600',
+  },
+
+  groupButton: {
     height: 50,
+    backgroundColor: '#007AFF',
     borderRadius: 8,
     justifyContent: 'center',
     alignItems: 'center',
+    marginTop: 10,
   },
-  buttonText: {
+
+  groupButtonText: {
     color: '#fff',
     fontSize: 16,
     fontWeight: '600',
