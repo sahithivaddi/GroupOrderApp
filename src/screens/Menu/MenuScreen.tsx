@@ -10,6 +10,8 @@ import {
 
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { RootStackParamList } from '../../navigation/AppNavigator';
+import { useNavigation } from '@react-navigation/native';
+import GroupOrderModal from '../GroupOrder/GroupOrderModal';
 
 type Props = NativeStackScreenProps<RootStackParamList, 'Menu'>;
 
@@ -22,7 +24,8 @@ export default function MenuScreen({ route }: Props) {
   const { restaurantName, menu } = route.params;
 
   const [menuItems, setMenuItems] = useState<MenuItem[]>(menu);
-
+  const [visible, setVisible] = useState<boolean>(false);
+  const groupOrderLink = 'https://goapp.com/group/ABCD123';
   return (
     <View style={styles.container}>
       <Text style={styles.title}>{restaurantName}</Text>
@@ -45,9 +48,17 @@ export default function MenuScreen({ route }: Props) {
         )}
       />
 
-      <TouchableOpacity style={styles.groupButton}>
+      <TouchableOpacity
+        style={styles.groupButton}
+        onPress={() => setVisible(true)}
+      >
         <Text style={styles.groupButtonText}>Group Order</Text>
       </TouchableOpacity>
+      <GroupOrderModal
+        visible={visible}
+        groupOrderLink={groupOrderLink}
+        onClose={() => setVisible(false)}
+      />
     </View>
   );
 }
