@@ -6,6 +6,16 @@ const { getDefaultConfig, mergeConfig } = require('@react-native/metro-config');
  *
  * @type {import('@react-native/metro-config').MetroConfig}
  */
-const config = {};
-
+const exclusionList = [
+  // CMake / native build intermediates — these get created and deleted
+  // rapidly during Gradle builds and crash Metro's watcher (ENOENT).
+  /.\/android\/\.cxx\/./,
+  /.\/android\/build\/./,
+  /.\/ios\/build\/./,
+];
+const config = {
+  resolver: {
+    blockList: exclusionList,
+  },
+};
 module.exports = mergeConfig(getDefaultConfig(__dirname), config);

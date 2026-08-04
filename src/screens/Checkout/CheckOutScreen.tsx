@@ -1,67 +1,77 @@
 import React from 'react';
-import {
-  StyleSheet,
-  Text,
-  TouchableOpacity,
-  View,
-} from 'react-native';
-import { useNavigation } from '@react-navigation/native';
-export default function  CheckOut()
- { 
-  const navigation = useNavigation;
+import {StyleSheet, Text, TouchableOpacity, View} from 'react-native';
+import {useNavigation} from '@react-navigation/native';
+import {NativeStackNavigationProp} from '@react-navigation/native-stack';
+import {RootStackParamList} from '../../navigation/AppNavigator';
+
+export default function CheckOut() {
+  const navigation =
+    useNavigation<NativeStackNavigationProp<RootStackParamList>>();
+
   return (
     <View style={styles.container}>
       <View style={styles.content}>
+        <View style={styles.iconCircle}>
+          <Text style={styles.icon}>✓</Text>
+        </View>
         <Text style={styles.title}>Order Placed!</Text>
         <Text style={styles.subtitle}>
-          Your group order has been placed successfully.
+          Your order has been confirmed and is on its way.
         </Text>
-</View>
- 
-<TouchableOpacity
-          style={styles.addButton}
-          onPress={() => navigation.navigate('Home')}>
-          <Text style={styles.addText}>Back to Home</Text>
-        </TouchableOpacity>
-        </View>
-          )}
+      </View>
+      <TouchableOpacity
+        style={styles.btn}
+        onPress={() => navigation.navigate('Home')}
+        activeOpacity={0.85}>
+        <Text style={styles.btnText}>Back to Home</Text>
+      </TouchableOpacity>
+    </View>
+  );
+}
+
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    justifyContent:'center',
-    padding: 20,
-    backgroundColor: '#fff',
+    backgroundColor: '#FAFAF8',
+    justifyContent: 'center',
+    padding: 32,
   },
-
-  content: {
+  content: {alignItems: 'center', marginBottom: 48},
+  iconCircle: {
+    width: 88,
+    height: 88,
+    borderRadius: 44,
+    backgroundColor: '#FF6B35',
+    justifyContent: 'center',
     alignItems: 'center',
-    paddingHorizontal: 24,
-   
+    marginBottom: 24,
+    shadowColor: '#FF6B35',
+    shadowOpacity: 0.35,
+    shadowRadius: 16,
+    shadowOffset: {width: 0, height: 6},
+    elevation: 8,
   },
-   title: {
-   
+  icon: {fontSize: 40, color: '#fff', fontWeight: '800'},
+  title: {
     fontSize: 30,
-    fontWeight: '700',
-    color: '#222',
-  },
-    subtitle: {
-    marginTop: 20,
+    fontWeight: '800',
+    color: '#1A1A1A',
+    marginBottom: 10,
     textAlign: 'center',
-    fontSize: 16,
-    color: '#777',
-    lineHeight: 24,
   },
-    addButton: {
-    marginTop: 20,
-    backgroundColor: '#007AFF',
-    padding:10,
-    alignItems:'center',
-    textAlign:'center',
-    borderRadius: 10,
+  subtitle: {
+    fontSize: 15,
+    color: '#6B7280',
+    textAlign: 'center',
+    lineHeight: 22,
+    maxWidth: 260,
   },
-
-  addText: {
-    color: '#fff',
-    fontWeight: '600',
+  btn: {
+    backgroundColor: '#1A1A1A',
+    height: 54,
+    borderRadius: 14,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
-})
+  btnText: {color: '#fff', fontSize: 16, fontWeight: '700'},
+});
