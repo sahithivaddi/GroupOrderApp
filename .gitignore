@@ -8,19 +8,17 @@ node_modules/
 
 # Android
 android/.gradle/
-android/app/build/
 android/build/
-android/app/.cxx/
+android/app/build/
 android/.cxx/
-
-# React Native
-node_modules/
+android/app/.cxx/
 
 # iOS
 ios/Pods/
 ios/build/
 
 # Metro
+.metro/
 .metro-health-check*
 
 # Environment
